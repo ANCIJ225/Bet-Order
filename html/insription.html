@@ -1,0 +1,52 @@
+<!DOCTYPE HTML>
+<html lang="fr">
+    <head>
+        <title>Insciption</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="../css/inscription.css">
+    </head>
+
+    <body>
+        <div align="center" class="demo-border">
+            <h1>INSCRIPTION</h1>
+            <form>
+                <label for="nom">Nom</label>
+                    <input
+                    type="text"
+                    name="nom"
+                    id="nom"
+                    required><p>
+                <label for="prenom">Prenom</label>
+                    <input
+                    type="text"
+                    name="prenom"
+                    id="prenom"
+                    required><p>
+                <label for="email">Email</label>
+                    <input 
+                    type="email"
+                    name="email"
+                    id="email"
+                    required><p>
+                <label for="password">Mot de passe</label>
+                    <input 
+                    type="password"
+                    name="password"
+                    id="password"
+                    minlength="8"
+                    pattern="^(?=.*[0-9])?=.*[!@#$%^&*()_\\-+=\\[\\]{};:'\,."
+                    required><p>
+                <label for="confirm-password">Confirmer Mot de passe</label>
+                    <input 
+                    type="password"
+                    name="confirm-password"
+                    id="confirm-password"
+                    minlength="8"
+                    pattern="^(?=.*[0-9])?=.*[!@#$%^&*()_\\-+=\\[\\]{};:'\,."
+                    required><p>
+                <button type="submit">S'INSCRIRE</button>
+        </form>
+
+
+    </body>
+</html>
